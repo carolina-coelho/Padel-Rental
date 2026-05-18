@@ -2,7 +2,7 @@ import kotlinx.serialization.Serializable
 import pt.isel.ls.webApi.model.Club
 
 @Serializable
-data class ClubRequest(val name: String)
+data class ClubRequest(val name : String)
 
 @Serializable
 data class ClubResponse(val name: String, val owner: Int, val cid: Int) // para os gets
